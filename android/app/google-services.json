@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "348990286665",
+    "project_id": "voip-call-app-a5843",
+    "storage_bucket": "voip-call-app-a5843.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:348990286665:android:515e157ded1edfd10b8898",
+        "android_client_info": {
+          "package_name": "com.example.voip_call"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnFBKDqyvWdkLqporVcjF8fLvzTKSZGuc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
